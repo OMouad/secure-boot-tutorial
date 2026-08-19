@@ -1,0 +1,14 @@
+# Docker creates these generated runtime outputs inside its build stages.
+/images/
+/work/
+*.serial.log
+*.console.log
+*.work.img
+*.tmp
+
+# Keep editor and interpreter residue out of the source tree.
+__pycache__/
+*.py[cod]
+.DS_Store
+*.swp
+.claude/

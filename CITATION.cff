@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this source tutorial, please cite it as below."
+title: "Build and Explore RISC-V Verified Boot"
+abstract: >-
+  A hands-on, source-built RISC-V verified-boot tutorial in QEMU. Docker acquires the pinned U-Boot
+  source archive, checks its SHA-256, builds and signs local FIT inputs, and seven runners let
+  readers observe verification, tampering, anti-rollback, storage, and parser-policy behavior.
+type: software
+authors:
+  - given-names: Mouad
+    family-names: Ouroui
+    affiliation: "RISC-V Ottawa"
+keywords:
+  - RISC-V
+  - secure boot
+  - root of trust
+  - U-Boot
+  - FIT
+  - anti-rollback
+  - QEMU
+  - assurance

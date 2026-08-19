@@ -1,0 +1,15 @@
+/dts-v1/;
+
+/ {
+	model = "sbt-demo-fdt";
+	#address-cells = <2>;
+	#size-cells = <2>;
+
+	chosen {
+	};
+
+	memory@80000000 {
+		device_type = "memory";
+		reg = <0x0 0x80000000 0x0 0x10000000>;
+	};
+};

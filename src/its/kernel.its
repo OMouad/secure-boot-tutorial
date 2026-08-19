@@ -1,0 +1,19 @@
+/dts-v1/;
+/ {
+	description = "signed boot v1: kernel + fdt + signed anti-rollback script";
+	#address-cells = <1>;
+	images {
+		kernel-1 { data=/incbin/("kernel.bin"); type="kernel"; arch="riscv"; os="linux"; compression="none"; load=<0x88000000>; entry=<0x88000000>; hash-1{algo="sha256";}; };
+		fdt-1 { data=/incbin/("dummy.dtb"); type="flat_dt"; arch="riscv"; compression="none"; hash-1{algo="sha256";}; };
+		antirollback-1 { data=/incbin/("antirollback-v1.txt"); type="script"; compression="none"; hash-1{algo="sha256";}; };
+	};
+	configurations {
+		default="conf-1";
+		conf-1 {
+			description="signed boot v1";
+			kernel="kernel-1"; fdt="fdt-1"; bootscript="antirollback-1";
+			firmware-version=<1>;
+			signature { algo="sha256,rsa2048"; key-name-hint="dev"; sign-images="kernel","fdt","bootscript"; };
+		};
+	};
+};

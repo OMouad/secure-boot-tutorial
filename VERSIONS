@@ -1,0 +1,24 @@
+# Source-build metadata and machine-read runtime mirror. U-Boot acquisition details live in
+# src/upstream/u-boot.env; this file records the versions used by the tutorial.
+
+UBOOT_VERSION=v2026.04
+UBOOT_SOURCE_URL=https://ftp.denx.de/pub/u-boot/u-boot-2026.04.tar.bz2
+UBOOT_COMMIT=88dc2788777babfd6322fa655df549a019aa1e69
+
+# Machine-read runtime QEMU policy enforced by run/lib.sh. QEMU_VALIDATED is a unique
+# strict comma-list; QEMU_MIN is its minimum and QEMU_VERSION is the documented producer evidence.
+QEMU_VALIDATED=8.2.2,10.0.11,11.0.2
+QEMU_MIN=8.2.2
+QEMU_VERSION=10.0.11
+
+# Documentary versions for the Linux/amd64 Docker path.
+OPENSBI_VERSION=v1.6
+OPENSSL_VERSION=3.5.6
+DTC_VERSION=1.7.2
+GCC_CROSS_PACKAGE=gcc-riscv64-linux-gnu
+BINUTILS_CROSS_PACKAGE=binutils-riscv64-linux-gnu
+DEBIAN_BASE=debian:trixie-slim@sha256:38a76d01668772e381ad2826d876627c89e7133e2f8a0f5d567306798b0f2a16
+DEBIAN_SNAPSHOT=20260803T000000Z
+
+# Generated files are local build outputs. Their exact names, modes, and hashes are checked by
+# the manifest created in the container.

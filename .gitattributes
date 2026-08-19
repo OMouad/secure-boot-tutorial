@@ -1,0 +1,28 @@
+# Generated payloads and locally built runtime files are binary; their bytes are not source text.
+*.itb        binary
+*.dtb        binary
+*.bin        binary
+*.img        binary
+*.uImage     binary
+*.elf        binary
+
+# Executable/source inputs and authorities are LF text.
+*.sh         text eol=lf
+*.py         text eol=lf
+*.cmd        text eol=lf
+*.config     text eol=lf
+*.its        text eol=lf
+*.dtsi       text eol=lf
+*.dts        text eol=lf
+*.env        text eol=lf
+*.patch      text eol=lf whitespace=-blank-at-eol,-space-before-tab
+*.cff        text eol=lf
+*.tsv        text eol=lf
+*.yml        text eol=lf
+Dockerfile   text eol=lf
+.dockerignore text eol=lf
+.gitignore   text eol=lf
+VERSIONS     text eol=lf
+*.key        text eol=lf
+*.crt        text eol=lf
+*.md         text

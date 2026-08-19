@@ -1,0 +1,14 @@
+NOTICE
+======
+
+This source tutorial builds local RISC-V verified-boot inputs with Docker. U-Boot source attribution
+and the applicable GPL-2.0-or-later notice are retained in
+[`LICENSE-3RDPARTY/UPSTREAM.md`](LICENSE-3RDPARTY/UPSTREAM.md) and
+[`LICENSE-3RDPARTY/gpl-2.0.txt`](LICENSE-3RDPARTY/gpl-2.0.txt). Debian package notices remain in
+the locally built image.
+
+Project-owned code, scripts, and configuration are Apache-2.0 under [`LICENSE`](LICENSE), except
+the local U-Boot-context patch, which declares GPL-2.0-or-later. Tutorial prose is CC-BY-SA-4.0
+under [`LICENSE-docs`](LICENSE-docs). Citation metadata is in [`CITATION.cff`](CITATION.cff).
+
+The public teaching credentials and their purpose are described in [`keys/README.md`](keys/README.md).
